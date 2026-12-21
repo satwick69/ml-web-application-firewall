@@ -184,10 +184,4 @@ angle_brackets, special_chars, path_length, body_length, badwords_count, class`
 - Features are hand-crafted character and keyword counts, so obfuscated payloads may be missed.
 - The model was trained on traffic from a single demo application.
 
-## Credits
 
-- **Maintainer:** [Siddh (@satwick69)](https://github.com/satwick69): repository setup, configuration
-  (portable paths, dependencies), documentation, running and studying the project.
-- **Original implementation** (code, dataset and trained model): the original project [Pratham-verma/Web_Application_Firewall](https://github.com/Pratham-verma/Web_Application_Firewall), used with permission.
-- Test target: [demo.testfire.net](http://demo.testfire.net) (Altoro Mutual), a public,
-  intentionally vulnerable demo site.
