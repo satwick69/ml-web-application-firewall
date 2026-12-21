@@ -1,7 +1,8 @@
 # ML-Based Web Application Firewall
 
-**Maintained by [Siddh (@satwick69)](https://github.com/satwick69)**: studied, documented and run
-to understand how a machine-learning WAF works.
+**Maintained by [Siddh (@satwick69)](https://github.com/satwick69)**, who set up, configured,
+documented and runs this project to study and showcase how a machine-learning WAF works.
+The original implementation is credited in [Credits](#credits).
 
 A Web Application Firewall (WAF) prototype that uses **Machine Learning (Logistic Regression)**
 to classify incoming HTTP requests as **good (legitimate)** or **bad (malicious)**, such as
@@ -136,9 +137,8 @@ pip install notebook
 jupyter notebook "Web application Firewall .ipynb"
 ```
 
-The notebook uses absolute paths from the machine it was first developed on
-(for example `C:\Users\...\All_data.csv`). Change them to `Data_Collection/All_data.csv`
-and `Testing_Data/Testing_data.csv` before running.
+Run the notebook from the repository root: it reads `Data_Collection/All_data.csv` and
+`Testing_Data/Testing_data.csv` using relative paths.
 
 ### Parse a new Burp Suite log
 
@@ -186,7 +186,8 @@ angle_brackets, special_chars, path_length, body_length, badwords_count, class`
 
 ## Credits
 
-- **Maintainer:** [Siddh (@satwick69)](https://github.com/satwick69): documentation, setup and study.
-- **Based on** the original project [Pratham-verma/Web_Application_Firewall](https://github.com/Pratham-verma/Web_Application_Firewall), used with permission.
+- **Maintainer:** [Siddh (@satwick69)](https://github.com/satwick69): repository setup, configuration
+  (portable paths, dependencies), documentation, running and studying the project.
+- **Original implementation** (code, dataset and trained model): the original project [Pratham-verma/Web_Application_Firewall](https://github.com/Pratham-verma/Web_Application_Firewall), used with permission.
 - Test target: [demo.testfire.net](http://demo.testfire.net) (Altoro Mutual), a public,
   intentionally vulnerable demo site.
