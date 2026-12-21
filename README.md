@@ -2,7 +2,7 @@
 
 **Maintained by [Siddh (@satwick69)](https://github.com/satwick69)**, who set up, configured,
 documented and runs this project to study and showcase how a machine-learning WAF works.
-The original implementation is credited in [Credits](#credits).
+
 
 A Web Application Firewall (WAF) prototype that uses **Machine Learning (Logistic Regression)**
 to classify incoming HTTP requests as **good (legitimate)** or **bad (malicious)**, such as
